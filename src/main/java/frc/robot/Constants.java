@@ -55,41 +55,41 @@ public final class Constants {
     public static final double WHEEL_LOCK_TIME = 10; // seconds
 
     public static class FL {
-      public static final int kTurnMotorId = 5;
-      public static final int kDriveMotorId = 6;
-      public static final int kAbsId = 0;
-    }
-
-    public static class FR {
-      public static final int kTurnMotorId = 9;
-      public static final int kDriveMotorId = 10;
+      public static final int kTurnMotorId = 8;
+      public static final int kDriveMotorId = 7;
       public static final int kAbsId = 2;
     }
 
+    public static class FR {
+      public static final int kTurnMotorId = 12;
+      public static final int kDriveMotorId = 11;
+      public static final int kAbsId = 3;
+    }
+
     public static class BL {
-      public static final int kTurnMotorId = 7;
-      public static final int kDriveMotorId = 8;
-      public static final int kAbsId = 1;
+      public static final int kTurnMotorId = 10;
+      public static final int kDriveMotorId = 9;
+      public static final int kAbsId = 4;
     }
 
     public static class BR {
-      public static final int kTurnMotorId = 11;
-      public static final int kDriveMotorId = 12;
-      public static final int kAbsId = 3;
+      public static final int kTurnMotorId = 14;
+      public static final int kDriveMotorId = 13;
+      public static final int kAbsId = 5;
     }
   }
 
-  public static class AlgaeConstants {
-    public static final int kWristMotorId = 13;
-    public static final int kIntakeMotorId = 14;
-  }
+  // public static class AlgaeConstants {
+  //   public static final int kWristMotorId = 23;
+  //   public static final int kIntakeMotorId = 24;
+  // }
 
-  public static class CoralConstants {
-    public static final int kLeftIndexMotorId = 11;
-    public static final int kRightIndexMotorId = 12;
+  // public static class CoralConstants {
+  //   public static final int kLeftIndexMotorId = 25;
+  //   public static final int kRightIndexMotorId = 26;
 
-    public static final int kIndexLaserCANId = 0;
-  }
+  //   public static final int kIndexLaserCANId = 0;
+  // }
 
   public static class ShooterConstants {
     // 2 Neos, 4in shooter wheels
@@ -109,19 +109,19 @@ public final class Constants {
   }
 
   // Intake subsystem CAN IDs start at 30
-  public static class IntakeConstants {
-    // SparkFlex controlling the intake flywheel
-    public static final int kPivotMotorId = 30;
-    public static final int kRollerMotorId = 31;
-  }
+  // public static class IntakeConstants {
+  //   // SparkFlex controlling the intake flywheel
+  //   public static final int kPivotMotorId = 30;
+  //   public static final int kRollerMotorId = 31;
+  // }
 
   // Hopper subsystem CAN IDs start at 40
   public static class HopperConstants {
     public static final int kHopperMotorId = 40;
   }
 
-  // Kicker subsystem CAN IDs start at 50
+  // Kicker subsystem CAN IDs start at 38
   public static class KickerConstants {
-    public static final int kKickerMotorId = 50;
+    public static final int kKickerMotorId = 38;
   }
 }

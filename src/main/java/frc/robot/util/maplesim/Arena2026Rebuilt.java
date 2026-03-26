@@ -4,6 +4,7 @@ import static edu.wpi.first.units.Units.Degrees;
 import static edu.wpi.first.units.Units.Inches;
 import static edu.wpi.first.units.Units.Meters;
 import static edu.wpi.first.units.Units.MetersPerSecond;
+import static edu.wpi.first.units.Units.Seconds;
 
 import edu.wpi.first.math.geometry.Pose2d;
 import edu.wpi.first.math.geometry.Pose3d;
@@ -13,7 +14,9 @@ import edu.wpi.first.math.geometry.Translation3d;
 import edu.wpi.first.math.kinematics.ChassisSpeeds;
 import edu.wpi.first.networktables.BooleanPublisher;
 import edu.wpi.first.networktables.DoublePublisher;
-import edu.wpi.first.units.measure.Units;
+//import edu.wpi.first.units.measure.Units;
+//import edu.wpi.first.units.measure.Time;
+//import edu.wpi.first.units.TimeUnit;
 import edu.wpi.first.units.measure.Angle;
 import edu.wpi.first.units.measure.Distance;
 import edu.wpi.first.units.measure.LinearVelocity;
@@ -22,6 +25,7 @@ import edu.wpi.first.wpilibj.DriverStation.Alliance;
 import java.util.List;
 import org.dyn4j.dynamics.Settings;
 import org.ironmaple.simulation.SimulatedArena;
+import org.ironmaple.simulation.seasonspecific.rebuilt2026.RebuiltHub;
 
 public class Arena2026Rebuilt extends SimulatedArena {
 
@@ -101,32 +105,37 @@ public class Arena2026Rebuilt extends SimulatedArena {
           new Pose2d(new Translation2d(Inches.of(651 - 42), Inches.of(170)), new Rotation2d()));
 
       // Colliders to describe the hub plus ramps
-      if (AddRampCollider) {
-        super.addRectangularObstacle(
-            Inches.of(47).in(Meters),
-            Inches.of(217).in(Meters),
-            new Pose2d(RebuiltHub.blueHubPose.toTranslation2d(), new Rotation2d()));
 
-        super.addRectangularObstacle(
-            Inches.of(47).in(Meters),
-            Inches.of(217).in(Meters),
-            new Pose2d(RebuiltHub.redHubPose.toTranslation2d(), new Rotation2d()));
+      
+      //if (AddRampCollider) {
+        //super.addRectangularObstacle(
+            //Inches.of(47).in(Meters),
+            //Inches.of(217).in(Meters),
+            //new Pose2d(RebuiltHub.blueHubPose.toTranslation2d(), new Rotation2d()));
+
+        //super.addRectangularObstacle(
+            //Inches.of(47).in(Meters),
+            //Inches.of(217).in(Meters),
+            //new Pose2d(RebuiltHub.redHubPose.toTranslation2d(), new Rotation2d()));
+      
       }
+      
 
       // Colliders to describe just the hub
-      else {
-        super.addRectangularObstacle(
-            Inches.of(47).in(Meters),
-            Inches.of(47).in(Meters),
-            new Pose2d(RebuiltHub.blueHubPose.toTranslation2d(), new Rotation2d()));
+      //else {
+        //super.addRectangularObstacle(
+            //Inches.of(47).in(Meters),
+            //Inches.of(47).in(Meters),
+            //new Pose2d(RebuiltHub.blueHubPose.toTranslation2d(), new Rotation2d()));
 
-        super.addRectangularObstacle(
-            Inches.of(47).in(Meters),
-            Inches.of(47).in(Meters),
-            new Pose2d(RebuiltHub.redHubPose.toTranslation2d(), new Rotation2d()));
+        //super.addRectangularObstacle(
+          //  Inches.of(47).in(Meters),
+            //Inches.of(47).in(Meters),
+            //new Pose2d(RebuiltHub.redHubPose.toTranslation2d(), new Rotation2d()));
       }
-    }
-  }
+    //}
+  //}
+
 
   /**
    *
@@ -172,11 +181,13 @@ public class Arena2026Rebuilt extends SimulatedArena {
 
     physicsWorld.setSettings(settings);
 
-    blueHub = new RebuiltHub(this, true);
-    super.addCustomSimulation(blueHub);
+    //*********************removed these two below blue/red hub  */
 
-    redHub = new RebuiltHub(this, false);
-    super.addCustomSimulation(redHub);
+    //blueHub = new RebuiltHub(this, true);
+    //super.addCustomSimulation(blueHub);
+
+    //redHub = new RebuiltHub(this, false);
+    //super.addCustomSimulation(redHub);
 
     blueOutpost = new RebuiltOutpost(this, true);
     super.addCustomSimulation(blueOutpost);
@@ -320,7 +331,7 @@ public class Arena2026Rebuilt extends SimulatedArena {
   @Override
   public void simulationSubTick(int tickNum) {
     if (shouldClock && !DriverStation.isAutonomous() && DriverStation.isEnabled()) {
-      clock -= getSimulationDt().in(Units.Seconds);
+      clock -= getSimulationDt().in(Seconds);
 
       if (clock <= 0) {
         clock = 25;

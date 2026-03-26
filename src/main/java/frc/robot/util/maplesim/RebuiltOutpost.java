@@ -68,7 +68,7 @@ public class RebuiltOutpost extends Goal {
         Centimeters.of(10),
         "Fuel",
         isBlue ? blueOutpostPose : redOutpostPose,
-        isBlue);
+        isBlue, isBlue);
 
     this.arena = arena;
     gamePieceCount = 24;

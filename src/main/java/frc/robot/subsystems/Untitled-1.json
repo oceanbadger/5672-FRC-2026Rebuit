@@ -1,0 +1,912 @@
+[
+    {
+        "messageType": 2,
+        "timestamp": -0.0000152587890625,
+        "seqNumber": 117,
+        "line": "********** Robot program starting **********"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 0.02762603759765625,
+        "seqNumber": 118,
+        "line": "NT: Listening on NT3 port 1735, NT4 port 5810"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 0.453521728515625,
+        "seqNumber": 119,
+        "line": "NT: Got a NT4 connection from 172.22.11.1 port 57728"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 0.4554443359375,
+        "seqNumber": 120,
+        "line": "NT: CONNECTED NT4 client 'Dashboard@1' (from 172.22.11.1:57728)"
+    },
+    {
+        "timestamp": 1.753204345703125,
+        "seqNumber": 121,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "StatusLogger: It is not recommended to log to RoboRIO internal storage. Plug in a flash drive.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 1.7554168701171875,
+        "seqNumber": 122,
+        "line": "StatusLogger: Logging REVLOG to '/home/lvuser/logs/REV_TBD_d3c08311f08aae8d.revlog'"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 1.7576904296875,
+        "seqNumber": 123,
+        "line": "StatusLogger: Renamed REVLOG from 'REV_TBD_d3c08311f08aae8d.revlog' to 'REV_20260324_182034.revlog' at '/home/lvuser/logs/REV_20260324_182034.revlog'"
+    },
+    {
+        "timestamp": 1.757965087890625,
+        "seqNumber": 124,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "StatusLogger: Log storage device has 55 MB of free space remaining. REVLOGs will get deleted below 50 MB of free space. Consider deleting logs off the storage device.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 4.745391845703125,
+        "seqNumber": 125,
+        "line": "====================================================="
+    },
+    {
+        "messageType": 2,
+        "timestamp": 4.7484588623046875,
+        "seqNumber": 126,
+        "line": "SETUP TELEMETRY"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 4.749031066894531,
+        "seqNumber": 127,
+        "line": "====================================================="
+    },
+    {
+        "messageType": 2,
+        "timestamp": 4.7998046875,
+        "seqNumber": 128,
+        "line": "DT ExponentialProfileMaxInput is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 4.800117492675781,
+        "seqNumber": 129,
+        "line": "DT TrapezoidalProfileMaxAcceleration is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 4.8004150390625,
+        "seqNumber": 130,
+        "line": "DT ExponentialProfileKV is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 4.800743103027344,
+        "seqNumber": 131,
+        "line": "DT ExponentialProfileKA is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 4.801033020019531,
+        "seqNumber": 132,
+        "line": "DT TrapezoidalProfileMaxJerk is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 4.80126953125,
+        "seqNumber": 133,
+        "line": "DT TrapezoidalProfileMaxVelocity is DISABLED!!"
+    },
+    {
+        "timestamp": 4.9172210693359375,
+        "seqNumber": 134,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Library initialization is complete.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 5.575447082519531,
+        "seqNumber": 135,
+        "line": "====================================================="
+    },
+    {
+        "messageType": 2,
+        "timestamp": 5.5758819580078125,
+        "seqNumber": 136,
+        "line": "SETUP TELEMETRY"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 5.57611083984375,
+        "seqNumber": 137,
+        "line": "====================================================="
+    },
+    {
+        "messageType": 2,
+        "timestamp": 5.5775299072265625,
+        "seqNumber": 138,
+        "line": "DT ExponentialProfileMaxInput is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 5.578025817871094,
+        "seqNumber": 139,
+        "line": "DT TrapezoidalProfileMaxAcceleration is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 5.578437805175781,
+        "seqNumber": 140,
+        "line": "DT ExponentialProfileKV is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 5.579002380371094,
+        "seqNumber": 141,
+        "line": "DT ExponentialProfileKA is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 5.579505920410156,
+        "seqNumber": 142,
+        "line": "DT TrapezoidalProfileMaxJerk is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 5.5800628662109375,
+        "seqNumber": 143,
+        "line": "DT TrapezoidalProfileMaxVelocity is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.039848327636719,
+        "seqNumber": 144,
+        "line": "====================================================="
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.041954040527344,
+        "seqNumber": 145,
+        "line": "SETUP TELEMETRY"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.042274475097656,
+        "seqNumber": 146,
+        "line": "====================================================="
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.043975830078125,
+        "seqNumber": 147,
+        "line": "DT ExponentialProfileMaxInput is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.044242858886719,
+        "seqNumber": 148,
+        "line": "DT TrapezoidalProfileMaxAcceleration is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.044456481933594,
+        "seqNumber": 149,
+        "line": "DT ExponentialProfileKV is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.044654846191406,
+        "seqNumber": 150,
+        "line": "DT ExponentialProfileKA is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.044853210449219,
+        "seqNumber": 151,
+        "line": "DT TrapezoidalProfileMaxJerk is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.045051574707031,
+        "seqNumber": 152,
+        "line": "DT TrapezoidalProfileMaxVelocity is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.1606292724609375,
+        "seqNumber": 153,
+        "line": "NT: WARNING: server ignoring SetProperties({\"unit\":\"second\"}) from client 0 on unpublished topic '/Mechanisms/Hopper/loopTime'; publish or set a value first (ServerClient4Base.cpp:74)"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.6154632568359375,
+        "seqNumber": 154,
+        "line": "====================================================="
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.616424560546875,
+        "seqNumber": 155,
+        "line": "SETUP TELEMETRY"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.61859130859375,
+        "seqNumber": 156,
+        "line": "====================================================="
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.618888854980469,
+        "seqNumber": 157,
+        "line": "DT ExponentialProfileMaxInput is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.6190948486328125,
+        "seqNumber": 158,
+        "line": "DT TrapezoidalProfileMaxAcceleration is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.6197357177734375,
+        "seqNumber": 159,
+        "line": "DT ExponentialProfileKV is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.620140075683594,
+        "seqNumber": 160,
+        "line": "DT ExponentialProfileKA is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.620414733886719,
+        "seqNumber": 161,
+        "line": "DT TrapezoidalProfileMaxJerk is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.620635986328125,
+        "seqNumber": 162,
+        "line": "DT TrapezoidalProfileMaxVelocity is DISABLED!!"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.667900085449219,
+        "seqNumber": 163,
+        "line": "NT: WARNING: server ignoring SetProperties({\"unit\":\"second\"}) from client 0 on unpublished topic '/Mechanisms/Kicker/loopTime'; publish or set a value first (ServerClient4Base.cpp:74)"
+    },
+    {
+        "timestamp": 6.9578094482421875,
+        "seqNumber": 164,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix-diagnostics] Server 2026.1.1 (Jan 23 2026, 23:30:20) running on port: 1250",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 6.9896392822265625,
+        "seqNumber": 165,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (55 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 6.990821838378906,
+        "seqNumber": 166,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger Started (Network: rio)",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 6.992439270019531,
+        "seqNumber": 167,
+        "numOccur": 1,
+        "errorCode": 1,
+        "flags": 0,
+        "details": "Joystick Button 8 on port 1 not available, check if controller is plugged in",
+        "location": "edu.wpi.first.wpilibj.DriverStation.reportJoystickUnpluggedWarning(DriverStation.java:1345)",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 6.993019104003906,
+        "seqNumber": 168,
+        "line": "Warning at edu.wpi.first.wpilibj.DriverStation.reportJoystickUnpluggedWarning(DriverStation.java:1345): Joystick Button 8 on port 1 not available, check if controller is plugged in"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 7.0789642333984375,
+        "seqNumber": 169,
+        "line": "Alliance changed to: Blue"
+    },
+    {
+        "timestamp": 7.307487487792969,
+        "seqNumber": 170,
+        "numOccur": 1,
+        "errorCode": 1,
+        "flags": 0,
+        "details": "PathPlanner attempted to create a command 'ScoreCoral' that has not been registered with NamedCommands.registerCommand",
+        "location": "com.pathplanner.lib.auto.NamedCommands.getCommand(NamedCommands.java:65)",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 7.3083343505859375,
+        "seqNumber": 171,
+        "line": "Warning at com.pathplanner.lib.auto.NamedCommands.getCommand(NamedCommands.java:65): PathPlanner attempted to create a command 'ScoreCoral' that has not been registered with NamedCommands.registerCommand"
+    },
+    {
+        "timestamp": 7.370994567871094,
+        "seqNumber": 172,
+        "numOccur": 1,
+        "errorCode": 1,
+        "flags": 0,
+        "details": "PathPlanner attempted to create a command 'Dealgae' that has not been registered with NamedCommands.registerCommand",
+        "location": "com.pathplanner.lib.auto.NamedCommands.getCommand(NamedCommands.java:65)",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 7.371406555175781,
+        "seqNumber": 173,
+        "line": "Warning at com.pathplanner.lib.auto.NamedCommands.getCommand(NamedCommands.java:65): PathPlanner attempted to create a command 'Dealgae' that has not been registered with NamedCommands.registerCommand"
+    },
+    {
+        "timestamp": 7.418304443359375,
+        "seqNumber": 174,
+        "numOccur": 1,
+        "errorCode": 1,
+        "flags": 0,
+        "details": "PathPlanner attempted to create a command 'driveForwards' that has not been registered with NamedCommands.registerCommand",
+        "location": "com.pathplanner.lib.auto.NamedCommands.getCommand(NamedCommands.java:65)",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 7.418754577636719,
+        "seqNumber": 175,
+        "line": "Warning at com.pathplanner.lib.auto.NamedCommands.getCommand(NamedCommands.java:65): PathPlanner attempted to create a command 'driveForwards' that has not been registered with NamedCommands.registerCommand"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 7.75823974609375,
+        "seqNumber": 176,
+        "line": "********** Robot program startup complete **********"
+    },
+    {
+        "timestamp": 7.790130615234375,
+        "seqNumber": 177,
+        "numOccur": 1,
+        "errorCode": 1,
+        "flags": 0,
+        "details": "Loop time of 0.02s overrun\n",
+        "location": "edu.wpi.first.wpilibj.IterativeRobotBase.printLoopOverrunMessage(IterativeRobotBase.java:436)",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 7.790992736816406,
+        "seqNumber": 178,
+        "line": "Warning at edu.wpi.first.wpilibj.IterativeRobotBase.printLoopOverrunMessage(IterativeRobotBase.java:436): Loop time of 0.02s overrun"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 7.791473388671875,
+        "seqNumber": 179,
+        "line": ""
+    },
+    {
+        "messageType": 2,
+        "timestamp": 7.8104095458984375,
+        "seqNumber": 180,
+        "line": "CommandScheduler loop overrun"
+    },
+    {
+        "timestamp": 8.034950256347656,
+        "seqNumber": 181,
+        "numOccur": 1,
+        "errorCode": 1,
+        "flags": 0,
+        "details": "\tTurretSubsystem.periodic(): 0.007902s\n\tKickerSubsystem.periodic(): 0.000742s\n\tSwerveDrivetrain.periodic(): 0.025117s\n\tbuttons.run(): 0.005899s\n\tIntake.periodic(): 0.000093s\n\tHoodSubsystem.periodic(): 0.000056s\n\tSuperstructure.periodic(): 0.001947s\n\tShooterSubsystem.periodic(): 0.000371s\n\tHopperSubsystem.periodic(): 0.000872s\n\tPivotSubsystem.periodic(): 0.001818s\n",
+        "location": "edu.wpi.first.wpilibj.Tracer.lambda$printEpochs$0(Tracer.java:62)",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.035568237304688,
+        "seqNumber": 182,
+        "line": "Warning at edu.wpi.first.wpilibj.Tracer.lambda$printEpochs$0(Tracer.java:62): \tTurretSubsystem.periodic(): 0.007902s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.035797119140625,
+        "seqNumber": 183,
+        "line": "\tKickerSubsystem.periodic(): 0.000742s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.0361328125,
+        "seqNumber": 184,
+        "line": "\tSwerveDrivetrain.periodic(): 0.025117s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.036460876464844,
+        "seqNumber": 185,
+        "line": "\tbuttons.run(): 0.005899s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.036842346191406,
+        "seqNumber": 186,
+        "line": "\tIntake.periodic(): 0.000093s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.03704833984375,
+        "seqNumber": 187,
+        "line": "\tHoodSubsystem.periodic(): 0.000056s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.037239074707031,
+        "seqNumber": 188,
+        "line": "\tSuperstructure.periodic(): 0.001947s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.037406921386719,
+        "seqNumber": 189,
+        "line": "\tShooterSubsystem.periodic(): 0.000371s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.037666320800781,
+        "seqNumber": 190,
+        "line": "\tHopperSubsystem.periodic(): 0.000872s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.037933349609375,
+        "seqNumber": 191,
+        "line": "\tPivotSubsystem.periodic(): 0.001818s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.038093566894531,
+        "seqNumber": 192,
+        "line": ""
+    },
+    {
+        "timestamp": 8.056411743164062,
+        "seqNumber": 193,
+        "numOccur": 1,
+        "errorCode": 1,
+        "flags": 0,
+        "details": "\tSmartDashboard.updateValues(): 0.003784s\n\tdisabledInit(): 0.002300s\n\trobotPeriodic(): 0.280736s\n\tLiveWindow.updateValues(): 0.000074s\n\tShuffleboard.update(): 0.000056s\n\tdisabledPeriodic(): 0.000519s\n",
+        "location": "edu.wpi.first.wpilibj.Tracer.lambda$printEpochs$0(Tracer.java:62)",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.056777954101562,
+        "seqNumber": 194,
+        "line": "Warning at edu.wpi.first.wpilibj.Tracer.lambda$printEpochs$0(Tracer.java:62): \tSmartDashboard.updateValues(): 0.003784s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.056983947753906,
+        "seqNumber": 195,
+        "line": "\tdisabledInit(): 0.002300s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.057159423828125,
+        "seqNumber": 196,
+        "line": "\trobotPeriodic(): 0.280736s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.057464599609375,
+        "seqNumber": 197,
+        "line": "\tLiveWindow.updateValues(): 0.000074s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.057640075683594,
+        "seqNumber": 198,
+        "line": "\tShuffleboard.update(): 0.000056s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.057807922363281,
+        "seqNumber": 199,
+        "line": "\tdisabledPeriodic(): 0.000519s"
+    },
+    {
+        "messageType": 2,
+        "timestamp": 8.057960510253906,
+        "seqNumber": 200,
+        "line": ""
+    },
+    {
+        "timestamp": 10.00201416015625,
+        "seqNumber": 201,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (55 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 13.002494812011719,
+        "seqNumber": 202,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (54 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 16.011001586914062,
+        "seqNumber": 203,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (54 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 19.01752471923828,
+        "seqNumber": 204,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (54 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 22.025100708007812,
+        "seqNumber": 205,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (54 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 25.035186767578125,
+        "seqNumber": 206,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (53 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 28.05500030517578,
+        "seqNumber": 207,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (53 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 31.0689697265625,
+        "seqNumber": 208,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (53 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 34.076622009277344,
+        "seqNumber": 209,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (53 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 37.084930419921875,
+        "seqNumber": 210,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (52 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 40.09434509277344,
+        "seqNumber": 211,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (52 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 43.10258483886719,
+        "seqNumber": 212,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (52 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 46.11378479003906,
+        "seqNumber": 213,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (52 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 49.12135314941406,
+        "seqNumber": 214,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (51 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 52.12870788574219,
+        "seqNumber": 215,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (51 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 55.13481140136719,
+        "seqNumber": 216,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (51 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 58.140289306640625,
+        "seqNumber": 217,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (51 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 61.1492919921875,
+        "seqNumber": 218,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (51 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 64.15153503417969,
+        "seqNumber": 219,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (50 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 67.15861511230469,
+        "seqNumber": 220,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (50 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 70.17291259765625,
+        "seqNumber": 221,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (50 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 73.17835998535156,
+        "seqNumber": 222,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (50 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 73.66093444824219,
+        "seqNumber": 223,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (49 MB) below 50 MB, deleted /home/lvuser/logs/2026-03-14_19-16-02/rio_2026-03-14_19-16-07.hoot",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 73.75138854980469,
+        "seqNumber": 224,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 1,
+        "details": "StatusLogger: Log storage device has less than 50 MB of free space remaining. Deleted '/home/lvuser/logs/REV_20260312_224347.revlog'",
+        "location": "",
+        "callStack": "",
+        "messageType": 0
+    },
+    {
+        "timestamp": 76.19866943359375,
+        "seqNumber": 225,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (56 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 79.21478271484375,
+        "seqNumber": 226,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (56 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 82.21908569335938,
+        "seqNumber": 227,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (56 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 85.23246765136719,
+        "seqNumber": 228,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (56 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 88.24211120605469,
+        "seqNumber": 229,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (55 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 91.24734497070312,
+        "seqNumber": 230,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (55 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    },
+    {
+        "timestamp": 94.25364685058594,
+        "seqNumber": 231,
+        "numOccur": 1,
+        "errorCode": 0,
+        "flags": 0,
+        "details": "[phoenix] Signal Logger: Available disk space (55 MB) is low; at 50 MB, old hoot logs will be deleted. Use Tuner X to download and delete hoot logs.",
+        "location": "",
+        "callStack": "",
+        "messageType": 1
+    }
+]

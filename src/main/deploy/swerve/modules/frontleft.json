@@ -6,17 +6,17 @@
   "absoluteEncoderOffset": 6.450,
   "drive": {
     "type": "sparkmax_neo",
-    "id": 6,
+    "id": 8,
     "canbus": null
   },
   "angle": {
     "type": "sparkmax_neo",
-    "id": 5,
+    "id": 7,
     "canbus": null
   },
   "encoder": {
-    "type": "thrifty",
-    "id": 0,
+    "type": "cancoder",
+    "id": 2,
     "canbus": null
   },
   "inverted": {

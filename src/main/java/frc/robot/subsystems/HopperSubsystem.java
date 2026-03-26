@@ -1,7 +1,10 @@
 package frc.robot.subsystems;
 
 import com.revrobotics.spark.SparkLowLevel.MotorType;
-import com.thethriftybot.ThriftyNova;
+import com.revrobotics.spark.SparkFlex;
+//import com.revrobotics.spark.SparkMax;
+//import com.thethriftybot.ThriftyNova;
+//import com.thethriftybot.devices.ThriftyNova;
 
 import edu.wpi.first.math.system.plant.DCMotor;
 import static edu.wpi.first.units.Units.Amps;
@@ -20,14 +23,21 @@ import yams.motorcontrollers.SmartMotorControllerConfig;
 import yams.motorcontrollers.SmartMotorControllerConfig.ControlMode;
 import yams.motorcontrollers.SmartMotorControllerConfig.MotorMode;
 import yams.motorcontrollers.SmartMotorControllerConfig.TelemetryVerbosity;
-import yams.motorcontrollers.local.NovaWrapper;
+//import yams.motorcontrollers.local.NovaWrapper;
+import yams.motorcontrollers.local.SparkWrapper;
 
 public class HopperSubsystem extends SubsystemBase {
 
   private static final double HOPPER_SPEED = 1.0;
 
+  //REV instead of Nova that is Spark FLEX controlling the NEO 
+
+
+  private SparkFlex hopperspark = new SparkFlex(Constants.HopperConstants.kHopperMotorId, MotorType.kBrushless);
+
+ 
   // Nova motor controller with NEO motor
-  private ThriftyNova hopperNova = new ThriftyNova(Constants.HopperConstants.kHopperMotorId);
+  //private ThriftyNova hopperNova = new ThriftyNova(Constants.HopperConstants.kHopperMotorId);
 
   private SmartMotorControllerConfig smcConfig = new SmartMotorControllerConfig(this)
       .withControlMode(ControlMode.OPEN_LOOP)
@@ -37,7 +47,8 @@ public class HopperSubsystem extends SubsystemBase {
       .withIdleMode(MotorMode.BRAKE)
       .withStatorCurrentLimit(Amps.of(40));
 
-  private SmartMotorController smc = new NovaWrapper(hopperNova, DCMotor.getNEO(1), smcConfig);
+  //private SmartMotorController smc = new NovaWrapper(hopperNova, DCMotor.getNEO(1), smcConfig);
+  private SmartMotorController smc = new SparkWrapper(hopperspark, DCMotor.getNEO(1), smcConfig);
 
   private final FlyWheelConfig hopperConfig = new FlyWheelConfig(smc)
       .withDiameter(Inches.of(4))

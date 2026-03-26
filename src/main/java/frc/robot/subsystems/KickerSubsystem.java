@@ -1,6 +1,10 @@
 package frc.robot.subsystems;
 
-import com.thethriftybot.ThriftyNova;
+//import com.thethriftybot.ThriftyNova;
+
+import com.revrobotics.spark.SparkFlex;
+import com.revrobotics.spark.SparkLowLevel.MotorType;
+//import com.thethriftybot.devices.ThriftyNova;
 
 import edu.wpi.first.math.system.plant.DCMotor;
 import static edu.wpi.first.units.Units.Amps;
@@ -19,14 +23,21 @@ import yams.motorcontrollers.SmartMotorControllerConfig;
 import yams.motorcontrollers.SmartMotorControllerConfig.ControlMode;
 import yams.motorcontrollers.SmartMotorControllerConfig.MotorMode;
 import yams.motorcontrollers.SmartMotorControllerConfig.TelemetryVerbosity;
-import yams.motorcontrollers.local.NovaWrapper;
+//import yams.motorcontrollers.local.NovaWrapper;
+import yams.motorcontrollers.local.SparkWrapper;
 
 public class KickerSubsystem extends SubsystemBase {
 
   private static final double KICKER_SPEED = 1.0;
 
   // Nova motor controller with NEO motor
-  private ThriftyNova kickerNova = new ThriftyNova(Constants.KickerConstants.kKickerMotorId);
+  //private ThriftyNova kickerNova = new ThriftyNova(Constants.KickerConstants.kKickerMotorId);
+
+  //Replace Nova motor with Sparkflex
+
+  private SparkFlex kickerspark = new SparkFlex(Constants.KickerConstants.kKickerMotorId, MotorType.kBrushless);
+
+
 
   private SmartMotorControllerConfig smcConfig = new SmartMotorControllerConfig(this)
       .withControlMode(ControlMode.OPEN_LOOP)
@@ -36,7 +47,11 @@ public class KickerSubsystem extends SubsystemBase {
       .withIdleMode(MotorMode.BRAKE)
       .withStatorCurrentLimit(Amps.of(20));
 
-  private SmartMotorController smc = new NovaWrapper(kickerNova, DCMotor.getNEO(1), smcConfig);
+  //private SmartMotorController smc = new NovaWrapper(kickerNova, DCMotor.getNEO(1), smcConfig);
+
+  private SmartMotorController smc = new SparkWrapper(kickerspark, DCMotor.getNEO(1), smcConfig);
+
+
 
   private final FlyWheelConfig kickerConfig = new FlyWheelConfig(smc)
       .withDiameter(Inches.of(4))

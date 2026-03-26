@@ -28,6 +28,9 @@ import static edu.wpi.first.units.Units.MetersPerSecond;
  * is active can be determined by using
  * {@link Arena2026Rebuilt#isActive(boolean)}
  */
+
+
+
 public class RebuiltHub extends Goal {
 
   protected static final Translation3d blueHubPose = new Translation3d(4.5974, 4.034536, 1.5748);
@@ -68,7 +71,10 @@ public class RebuiltHub extends Goal {
    * @param arena  The host arena of this HUB.
    * @param isBlue Wether this is the blue HUB or the red one.
    */
-  public RebuiltHub(Arena2026Rebuilt arena, boolean isBlue) {
+  
+ 
+   
+  public RebuiltHub(Arena2026Rebuilt arena, boolean isBlue) { 
     super(
         arena,
         Inches.of(47),
@@ -76,7 +82,7 @@ public class RebuiltHub extends Goal {
         Inches.of(10),
         "Fuel",
         isBlue ? blueHubPose : redHubPose,
-        isBlue);
+        isBlue, isBlue); 
 
     this.arena = arena;
     StructPublisher<Pose3d> HubPosePublisher = NetworkTableInstance.getDefault()
@@ -92,7 +98,6 @@ public class RebuiltHub extends Goal {
         + Math.pow(GamePiece.getPose3d().getZ() - position.getZ(), 2) < Math.pow(GoalRadius, 2);
   }
 
-  @Override
   protected boolean checkRotation(GamePiece GamePiece) {
     return true;
   }
@@ -123,3 +128,4 @@ public class RebuiltHub extends Goal {
     return;
   }
 }
+
