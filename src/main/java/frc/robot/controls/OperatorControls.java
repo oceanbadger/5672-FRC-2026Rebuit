@@ -91,6 +91,16 @@ public class OperatorControls {
     controller.rightBumper().onFalse(
         superstructure.intakeOffCommand()
     );
+
+    // PIVOT INTAKE DOWN --> up d-pad
+    controller.povUp().whileTrue(
+        superstructure.pivotDownCommand()
+    );
+
+    // PIVOT INTAKE UP --> down d-pad
+    controller.povDown().whileTrue(
+        superstructure.pivotUpCommand()
+    );
   }
 }
 

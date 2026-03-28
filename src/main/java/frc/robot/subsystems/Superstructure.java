@@ -32,6 +32,7 @@ public class Superstructure extends SubsystemBase {
   public final Intake intake;
   public final HopperSubsystem hopper;
   public final KickerSubsystem kicker;
+  public final PivotSubsystem pivot;
 
   // -----------------------------
   // Internal state
@@ -60,7 +61,8 @@ public class Superstructure extends SubsystemBase {
       HoodSubsystem hood,
       Intake intake,
       HopperSubsystem hopper,
-      KickerSubsystem kicker) {
+      KickerSubsystem kicker,
+      PivotSubsystem pivot) {
 
     this.shooter = shooter;
     this.turret = turret;
@@ -68,6 +70,7 @@ public class Superstructure extends SubsystemBase {
     this.intake = intake;
     this.hopper = hopper;
     this.kicker = kicker;
+    this.pivot = pivot;
 
     // Triggers
     this.isShooterAtSpeed = new Trigger(
@@ -214,6 +217,14 @@ public class Superstructure extends SubsystemBase {
   public Command intakeReverseCommand() {
     return Commands.run(() -> intake.driveFeedOut())
         .withName("Superstructure.intakeReverse");
+  }
+
+  public Command pivotUpCommand() {
+    return Commands.run(() -> pivot.goUpper());
+  }
+
+  public Command pivotDownCommand() {
+    return Commands.run(() -> pivot.goLower());
   }
 
   // -----------------------------

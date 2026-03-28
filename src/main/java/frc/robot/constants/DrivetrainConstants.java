@@ -45,8 +45,10 @@ public class DrivetrainConstants {
 
     public static final double flEncoderOffset = -0.02978515625;
     public static final double frEncoderOffset = -0.3916015625;
-    public static final double blEncoderOffset = -0.01171875;
-    public static final double brEncoderOffset = -0.34521484375;
+    //public static final double blEncoderOffset = -0.01171875;
+    //public static final double brEncoderOffset = -0.34521484375;
+    public static final double blEncoderOffset = -0.03171875;
+    public static final double brEncoderOffset = -0.43521484375;
 
     public static final Pigeon2Configuration gyroConfig = new Pigeon2Configuration().withMountPose(new MountPoseConfigs().withMountPoseYaw(0.0));
 

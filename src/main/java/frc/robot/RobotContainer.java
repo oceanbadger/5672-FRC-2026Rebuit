@@ -24,6 +24,7 @@ import frc.robot.Constants.ControllerConstants;
 import frc.robot.subsystems.HoodSubsystem;
 import frc.robot.subsystems.HopperSubsystem;
 import frc.robot.subsystems.KickerSubsystem;
+import frc.robot.subsystems.PivotSubsystem;
 import frc.robot.subsystems.ShooterSubsystem;
 import frc.robot.subsystems.Superstructure;
 import frc.robot.subsystems.SwerveDrivetrain;
@@ -42,10 +43,11 @@ public class RobotContainer {
   private final HopperSubsystem hopper = new HopperSubsystem();
   private final KickerSubsystem kicker = new KickerSubsystem();
   private final HoodSubsystem hood = new HoodSubsystem();
+  private final PivotSubsystem pivot = new PivotSubsystem();
   private final Intake intake = new Intake();     // <--- INTAKE ADDED
 
   private final Superstructure superstructure =
-      new Superstructure(shooter, turret, hood, intake, hopper, kicker);
+      new Superstructure(shooter, turret, hood, intake, hopper, kicker, pivot);
 
   private final SendableChooser<Command> autoChooser;
 

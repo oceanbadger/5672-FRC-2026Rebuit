@@ -9,9 +9,9 @@ import com.revrobotics.spark.config.SparkBaseConfig.IdleMode;
 
 public final class PivotConstants {
 
-  public static final double UPPER_POSITION = -3;
-  public static final double LOWER_POSITION = -53.5;
-  public static double kP = 0;
+  public static final double UPPER_POSITION = -3; //-3 old value (7:27pm mar 27)
+  public static final double LOWER_POSITION = -30; //53.5 old value (7:27pm mar 27)
+  public static double kP = 0.1;
   public static double kI = 0;
   public static double kD = 0;
 
@@ -21,8 +21,8 @@ public final class PivotConstants {
 
     static {
          pivotConfig
-          .inverted(false)
-          .idleMode(IdleMode.kBrake)
+          .inverted(true)
+          .idleMode(IdleMode.kCoast)
           .smartCurrentLimit(pivotSmartCurrentLimit)
           .openLoopRampRate(0.0)
           .closedLoopRampRate(0.0);
